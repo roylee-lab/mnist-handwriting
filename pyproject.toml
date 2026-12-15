@@ -1,0 +1,27 @@
+[project]
+name = "mnist-handwriting"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Chanyou Lee", email = "roylee_jr@naver.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "joblib>=1.6.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openvino>=2026.5.1",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "scikit-learn>=1.10.0",
+    "scipy>=1.18.1",
+    "tensorflow>=2.22.0",
+]
+
+[project.scripts]
+mnist-handwriting = "mnist_handwriting:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
